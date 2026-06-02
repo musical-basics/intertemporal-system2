@@ -5,6 +5,7 @@ out
 dist
 coverage
 *.tsbuildinfo
+repomix-output.*
 .env
 .env*.local
 .vercel

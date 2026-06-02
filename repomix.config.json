@@ -1,0 +1,53 @@
+{
+  "$schema": "https://repomix.com/schemas/latest/schema.json",
+  "output": {
+    "filePath": "repomix-output.xml",
+    "style": "xml",
+    "fileSummary": true,
+    "directoryStructure": true,
+    "removeComments": false,
+    "removeEmptyLines": false,
+    "topFilesLength": 10
+  },
+  "include": [
+    "src/**/*",
+    "public/**/*",
+    "package.json",
+    "next.config.ts",
+    "tsconfig.json",
+    "next-env.d.ts"
+  ],
+  "ignore": {
+    "useGitignore": true,
+    "useDotIgnore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "repomix-output.*",
+      "README.md",
+      ".gitignore",
+      ".env",
+      ".env.*",
+      ".vercel/**",
+      ".next/**",
+      ".data/**",
+      "node_modules/**",
+      "coverage/**",
+      "dist/**",
+      "out/**",
+      "*.tsbuildinfo",
+      "*.log",
+      "*.png",
+      "*.jpg",
+      "*.jpeg",
+      "*.gif",
+      "*.webp",
+      ".DS_Store"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  },
+  "tokenCount": {
+    "encoding": "o200k_base"
+  }
+}
